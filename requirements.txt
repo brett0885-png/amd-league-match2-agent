@@ -1,0 +1,10 @@
+# Container deps (base image already provides torch + PIL).
+# Installed at image build time only.
+transformers>=4.57
+accelerate
+huggingface_hub
+qwen-vl-utils
+opencv-python-headless
+rapidocr-onnxruntime
+numpy
+pillow

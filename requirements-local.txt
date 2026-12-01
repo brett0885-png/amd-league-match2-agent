@@ -1,0 +1,6 @@
+# Local CPU eval harness deps (this VM / any CPU box). The VLM backend is
+# GPU-only and is exercised in the container turn, not locally.
+rapidocr-onnxruntime
+opencv-python-headless
+numpy
+pillow
